@@ -1,5 +1,5 @@
 # alborob
-<<<<<<< HEAD
+
 
 A sandbox escape toolkit for iOS 15.0 through 27.3 (RC), packaged as a buildable
 iOS app. It turns the hotd0g research (siriactionsd's unguarded
@@ -181,6 +181,3 @@ GPL-3.0-or-later. Derived from **hotd0g** by Simon Münch (lostfnm), Copyright (
 2026, and carries the same license. The escape mechanism, bookmark container
 handling, and provider probing originate there; alborob adds the write path,
 container survey, inode map caching, and the app around it.
-=======
-sandbox escape for iOS 15.0 to 27.3 (RC)
->>>>>>> 0becd9ad235305fade328b0db4a41326d1b92d89
