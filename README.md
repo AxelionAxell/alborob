@@ -39,23 +39,6 @@ open alborob.xcodeproj
 `CFBundleIdentifier` ships as `com.alborob.alborob`; change it if the profile
 complains. Deployment target is 15.0.
 
-## Getting an IPA
-
-Two paths, neither of which requires a Mac in your hands.
-
-### GitHub Actions (no Mac needed)
-
-`.github/workflows/build-ipa.yml` builds on a `macos-15` runner with
-`CODE_SIGNING_ALLOWED=NO` and uploads `alborob.ipa` as an artifact.
-
-```
-cd alborob
-git init && git add -A && git commit -m "alborob"
-gh repo create alborob --private --source=. --push
-gh run watch            # or: Actions tab on github.com
-gh run download --name alborob-ipa
-```
-
 The artifact is **unsigned**. It installs only after it is signed with a
 certificate your device trusts:
 
